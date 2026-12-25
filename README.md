@@ -2,6 +2,7 @@
 
 BE Mechanical Engineering undergraduate at SMME, National University of Sciences & Technology (NUST H-12, Islamabad).
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-ficer.org%2Fself-111827?style=flat-square&logo=google-chrome&logoColor=white)](https://ficer.org/self)
 [![Website](https://img.shields.io/badge/Website-ficer.org-0A66C2?style=flat-square&logo=google-chrome&logoColor=white)](https://ficer.org)
 [![Email](https://img.shields.io/badge/Email-abdullah.yahya1947%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abdullah.yahya1947@gmail.com)
 
